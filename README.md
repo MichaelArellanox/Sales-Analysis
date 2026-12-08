@@ -17,7 +17,7 @@ Let me know if you need anything else!
 // Steven
 
 
-### Data set
+### Database
 - [AdventureWorks Database](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15&tabs=ssms)
 
 ### Tools Used

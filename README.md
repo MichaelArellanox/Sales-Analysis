@@ -23,3 +23,7 @@ Let me know if you need anything else!
 ### Tools Used
 - Microsoft SQL Server Management Studio 22 for data analysis: [SQL Code]()
 - Microsoft Power BI for data visualization: [Dashboard]()
+
+### PowerBI Dashboard
+- [Dashboard](https://app.powerbi.com/links/_kEeuRh2Xu?ctid=68fc2b5c-fc59-4ba9-9852-c77b104b8f6d&pbi_source=linkShare)
+

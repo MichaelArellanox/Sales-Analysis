@@ -21,7 +21,8 @@ Let me know if you need anything else!
 - [AdventureWorks Database](https://learn.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15&tabs=ssms)
 
 ### Tools Used
-- Microsoft SQL Server Management Studio 22 for data analysis: [SQL Code]()
+- Microsoft SQL Server Management Studio 22 for data analysis:
+    - SQL Scripts: 
 - Microsoft Power BI for data visualization: [Interactive Dashboard](https://app.powerbi.com/links/_kEeuRh2Xu?ctid=68fc2b5c-fc59-4ba9-9852-c77b104b8f6d&pbi_source=linkShare)
 
 

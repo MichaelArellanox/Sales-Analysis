@@ -22,7 +22,7 @@ Best, Link
 
 ### Tools Used
 - Microsoft SQL Server Management Studio 22 for data analysis: [SQL Scripts & Cleansed Tables](https://github.com/MichaelArellanox/Sales-Analysis/tree/main/Sales%20Analysis)
-- Microsoft Power BI for data visualization: [Interactive Dashboard](https://app.powerbi.com/links/_kEeuRh2Xu?ctid=68fc2b5c-fc59-4ba9-9852-c77b104b8f6d&pbi_source=linkShare&bookmarkGuid=0cc6c898-ff9d-4597-ae7d-8b5d8d326408)
+- Microsoft Power BI for data visualization: [Interactive Dashboard](https://app.powerbi.com/links/NDl42gFEwD?ctid=68fc2b5c-fc59-4ba9-9852-c77b104b8f6d&pbi_source=linkShare)
 
 
 
